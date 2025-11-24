@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Pacientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Formulario de Pacientes</h2>
+
+    <!-- FORMULARIO PARA GUARDAR -->
+    <h3>Guardar Nuevo Paciente</h3>
+    <form id="pacientes">   
+        <div>
+            <label for="id_del_paciente">ID del paciente:</label>
+            <input type="text" id="id_del_paciente" name="id_del_paciente" placeholder="ID del paciente">
+            <span id="error-id" class="error"></span>
+        </div>
+
+        <div>
+            <label for="Nombre">Nombre:</label>
+            <input type="text" id="Nombre" name="Nombre" placeholder="Nombre">
+            <span id="error-nombre" class="error"></span>
+        </div>
+
+        <div>
+            <label for="Muestra_a_analizar">Muestra a analizar:</label>
+            <input type="text" id="Muestra_a_analizar" name="Muestra_a_analizar" placeholder="Muestra a analizar">
+            <span id="error-muestra" class="error"></span>
+        </div>
+
+        <div>
+            <button type="submit">Guardar</button>
+        </div>
+    </form>
+
+    <!-- SECCIÓN BUSCAR -->
+    <h3>Buscar Paciente</h3>
+
+    <div id="busqueda-container">
+
+        <div>
+            <label for="idBuscar">Ingresa ID para buscar:</label>
+            <input type="text" id="idBuscar" placeholder="ID del paciente a buscar">
+            <button id="buscarBtn">Buscar por ID</button>
+        </div>
+
+        <div>
+            <label for="nombreBuscar">Ingresa Nombre para buscar:</label>
+            <input type="text" id="nombreBuscar" placeholder="Nombre del paciente a buscar">
+            <button id="buscarNombreBtn">Buscar por Nombre</button>
+        </div>
+
+    </div>
+
+    <!-- ÁREA DE RESULTADOS -->
+    <div id="resultados"></div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

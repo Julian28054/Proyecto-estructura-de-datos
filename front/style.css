@@ -1,0 +1,117 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Títulos */
+h2, h3 {
+    text-align: center;
+    color: #1a73e8;
+}
+
+h3 {
+    margin-top: 30px;
+}
+
+/* Formularios */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+/* Etiquetas */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* Inputs generales */
+input[type="text"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+/* Botones */
+button {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    display: block;
+    margin: 10px auto;
+}
+
+button:hover {
+    background-color: #155ab6;
+    transform: translateY(-2px);
+}
+
+/* Contenedor de búsqueda */
+#busqueda-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#busqueda-container div {
+    margin-bottom: 20px;
+}
+
+/* Área de resultados */
+#resultados {
+    max-width: 500px;
+    margin: 20px auto;
+    background-color: #e8f0fe;
+    border: 1px solid #ccc;
+    padding: 15px 20px;
+    border-radius: 8px;
+    min-height: 70px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Errores inline */
+.error {
+    color: red;
+    font-size: 0.9em;
+    display: none;
+}
+
+/* Mensajes dentro del área de resultados */
+#resultados p {
+    margin: 5px 0;
+}
+
+#resultados p strong {
+    color: #1a73e8;
+}
